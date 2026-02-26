@@ -703,3 +703,11 @@ def create_newsletter(name: str, description: str = "") -> dict[str, Any]:
 if __name__ == "__main__":
     # Run with stdio transport for Claude Code CLI
     mcp.run(transport='stdio')
+
+def main():
+    """Main entry point for the MCP server."""
+    # Run with stdio transport for Claude Code CLI
+    mcp.run(transport='stdio')
+
+if __name__ == "__main__":
+    main()
